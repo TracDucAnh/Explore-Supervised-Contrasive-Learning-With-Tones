@@ -1,0 +1,26 @@
+# Core scientific
+numpy
+pandas
+scipy
+
+# Audio processing
+librosa
+soundfile
+
+# Deep learning
+torch
+torchcodec
+torchaudio
+
+# HuggingFace
+transformers
+
+# Data loading & utilities
+tqdm
+
+# Visualization
+matplotlib
+seaborn
+
+# Machine learning & analysis
+scikit-learn
